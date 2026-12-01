@@ -1,9 +1,7 @@
 import java.util.Scanner;
 
 public class DateConvertor {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        String dateString = sc.nextLine();
+    public static String convertDate(String dateString) {
         int dayEndIndex = 2;
         try {
             Integer.parseInt(dateString.substring(0, dayEndIndex));
@@ -19,6 +17,14 @@ public class DateConvertor {
         int day = Integer.parseInt(dateString.substring(0, dayEndIndex));
         int month = Integer.parseInt(dateString.substring(dayEndIndex + 1, monthEndIndex));
         int year = Integer.parseInt(dateString.substring(monthEndIndex + 1));
-        System.out.printf("%02d-%02d-%04d", month, day, year);
+
+        String date = "%02d-%02d-%04d";
+        return String.format(date, month, day, year);
+    }
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        String dateString = scan.nextLine();
+        String convertedDate = convertDate(dateString);
+        System.out.println(convertedDate);
     }
 }
