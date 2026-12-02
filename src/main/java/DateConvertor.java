@@ -1,3 +1,8 @@
+/*
+* Author: Cary
+* Q1 + Q2
+* */
+
 import java.util.Scanner;
 
 public class DateConvertor {

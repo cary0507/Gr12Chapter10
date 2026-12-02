@@ -1,3 +1,8 @@
+/*
+* Author: Cary
+* Q4
+* */
+
 import java.util.Scanner;
 
 public class StringStartWith {
